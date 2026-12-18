@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:edumanage}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USER:edumanage}
+    password: ${DB_PASSWORD:edumanage123}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
